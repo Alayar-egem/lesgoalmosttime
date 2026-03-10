@@ -1,38 +1,66 @@
-.App {
-  text-align: center;
+.header_inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
 }
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.header_brand {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  gap: 4px;
+}
+.header_nav {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
 }
 
-.App-link {
-  color: #61dafb;
+.header_link {
+  display: flex;
+}
+.catalog,
+.favorites {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.catalog_title,
+.favorites_title {
+  margin: 0;
+  font-size: 1.8rem;
+  color: var(--color-text);
+}
+.catalog_controls {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.catalog_grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 16px;
+}
+.user-card {
+  display: flex;
+  flex-direction: column;
+}
+.user-card_avatar {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  background: rgba(0, 0, 0, 0.04);
+}
+.user-card_meta-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+.user-card_button {
+  width: 100%;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+
+.user-card_button_secondary:hover {
+  background: rgba(0, 0, 0, 0.14);
 }
+
